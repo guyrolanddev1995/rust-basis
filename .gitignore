@@ -1,0 +1,12 @@
+# Rust
+/target/
+
+# IntelliJ IDEA
+/.idea/
+*.iml
+
+# Backup files
+*~
+*.swp
+*.swo
+GUIDE_RUST.md
